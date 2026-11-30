@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "kengu",
+  "version": "${version}",
+  "name": "Kengu Client",
+  "description": "Modre GUI s animacemi a uvodni loading animaci. Hra zustava vanilla.",
+  "authors": ["Kengu"],
+  "license": "MIT",
+  "icon": "assets/kengu/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.kengu.client.KenguClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
